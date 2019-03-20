@@ -4,7 +4,8 @@
 
 * One way to create an immutable class is by making all the member variables as final as shown below,
 
-`    class TestClass {
+`    
+    class TestClass {
     private final int id;
     private final String name;
 
