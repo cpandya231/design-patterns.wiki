@@ -4,20 +4,21 @@
 
 * One way to create an immutable class is by making all the member variables as final as shown below,
 
-`
-class TestClass {                           
- 
-   private  final int id;                  
-   private final  String name;             
-   public TestClass(int id, String name) { 
-        this.id = id;                       
-        this.name = name;                   
-    }                                       
-   public int getId() {                    
-        return id;                          
-    }                                       
-   public String getName() {               
-        return name;                        
-    }                                       
-}
+`    class TestClass {
+    private final int id;
+    private final String name;
+
+    public TestClass(int id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+    }                              
 `
